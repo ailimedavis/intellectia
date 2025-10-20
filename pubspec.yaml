@@ -1,0 +1,62 @@
+name: flutter_intellectia
+description: "Intellectia"
+publish_to: 'none'
+version: 0.1.5
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cloud_firestore: ^5.6.7
+  firebase_core: ^3.13.0
+  flutter_launcher_icons: ^0.14.3
+  flutter_native_splash: ^2.4.6
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  just_audio: ^0.10.2
+  http: ^1.4.0
+  shared_preferences: ^2.5.3
+  uuid: ^4.5.1
+  provider: ^6.1.5
+  flutter_markdown: ^0.7.7+1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  build_runner: 2.4.13
+  hive_generator: ^2.0.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/questions_local_new.json
+    - assets/materials/
+    - assets/audios/
+    - assets/select_questions/
+
+  fonts:
+    - family: Nunito
+      fonts:
+        - asset: fonts/nunito.ttf
+        - asset: fonts/nunito-italic.ttf
+          style: italic
+    - family: Nove
+      fonts:
+        - asset: fonts/nove.ttf
+
+flutter_native_splash:
+  color: "#57145a"
+  image: assets/logo/logo512.png
+  android_12:
+    color: "#57145a"
+    icon_background_color: "#57145a"
+    image: assets/logo/logo1152.png
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/logo/logo-na.jpg"
+  min_sdk_android: 21

@@ -1,0 +1,1894 @@
+{
+    "questions": [
+        {
+            "id": "350819c6-e246-4ea7-8303-6bca8facb0f4",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Se João tem 2 balas e ganha mais 3, com quantas balas ele fica no total?",
+            "correctAnswers": "5",
+            "listWrongAnswers": "4;6;3"
+        },
+        {
+            "id": "cdcdff5a-3b1d-4170-a881-0fa85bf7b011",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Qual número vem depois do número 7?",
+            "correctAnswers": "8",
+            "listWrongAnswers": "6;9;10"
+        },
+        {
+            "id": "36100399-5f97-41b3-9c30-22d47ece9b1f",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Qual desses números é o menor: 2, 5, 9, 4?",
+            "correctAnswers": "2",
+            "listWrongAnswers": "4;5;9"
+        },
+        {
+            "id": "3e020343-2b8e-449f-8759-222afee327a5",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Se um carrinho tem 4 rodas, quantas rodas terão 2 carrinhos iguais?",
+            "correctAnswers": "8",
+            "listWrongAnswers": "6;4;10"
+        },
+        {
+            "id": "17e025c0-5d56-4487-9685-1a7020c55b1e",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Quantos dedos temos nas duas mãos juntas?",
+            "correctAnswers": "10",
+            "listWrongAnswers": "8;12;9"
+        },
+        {
+            "id": "754bc45b-3aa2-4e65-bedb-41333ef2cbd8",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Pedro tem 1 bola e ganha mais 2. Com quantas bolas ele fica?",
+            "correctAnswers": "3",
+            "listWrongAnswers": "2;4;1"
+        },
+        {
+            "id": "78a40686-3743-466b-998d-f2fc8ddc36a1",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Se temos 5 laranjas e comemos 2, quantas restam?",
+            "correctAnswers": "3",
+            "listWrongAnswers": "2;4;1"
+        },
+        {
+            "id": "c42f2b12-14c7-4b43-9573-9ca5c74c1ebf",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Qual número é maior: 3 ou 7?",
+            "correctAnswers": "7",
+            "listWrongAnswers": "3;5;6"
+        },
+        {
+            "id": "5fa4905e-850e-4d10-9197-69b2dbd8a3ee",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Se uma caixa tem 10 lápis e tiramos 5, quantos sobram?",
+            "correctAnswers": "5",
+            "listWrongAnswers": "4;6;3"
+        },
+        {
+            "id": "6ff44465-33fa-48a2-99b8-239038882de4",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Qual número completa a sequência: 1, 2, 3, __?",
+            "correctAnswers": "4",
+            "listWrongAnswers": "5;6;2"
+        },
+        {
+            "id": "9468c49a-07c1-49c7-8316-e838e9edf67e",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Quantos olhos tem uma pessoa normalmente?",
+            "correctAnswers": "2",
+            "listWrongAnswers": "1;3;4"
+        },
+        {
+            "id": "642b48fb-70c4-42af-bd69-3c038c320d59",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Qual número falta na sequência: 4, 5, __, 7?",
+            "correctAnswers": "6",
+            "listWrongAnswers": "5;7;8"
+        },
+        {
+            "id": "c7d3c83e-0a1e-43ab-aa09-d2dd3d2c98e5",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Se temos 3 maçãs e damos 1, quantas restam?",
+            "correctAnswers": "2",
+            "listWrongAnswers": "1;3;0"
+        },
+        {
+            "id": "ca0e2b6f-0dd2-4c7f-835d-bc3f984e8101",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Qual número é menor: 9 ou 6?",
+            "correctAnswers": "6",
+            "listWrongAnswers": "9;7;8"
+        },
+        {
+            "id": "64108e0c-8717-4316-8024-cd0911ca1ec6",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Se um livro custa 5 reais e eu tenho 10, quanto me sobra após a compra?",
+            "correctAnswers": "5",
+            "listWrongAnswers": "10;4;6"
+        },
+        {
+            "id": "ba591619-7ac2-4ef5-b1f4-b1e04dd48f4e",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Quantas pernas tem um cachorro?",
+            "correctAnswers": "4",
+            "listWrongAnswers": "2;6;3"
+        },
+        {
+            "id": "26ab59a2-a479-4a1d-8b31-e7ea0f2b1c16",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Qual número é o dobro de 3?",
+            "correctAnswers": "6",
+            "listWrongAnswers": "5;7;9"
+        },
+        {
+            "id": "a04b485a-6de6-47e2-ada7-8cfa99ee88d4",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Se Ana tem 4 brinquedos e ganha mais 1, com quantos ela fica?",
+            "correctAnswers": "5",
+            "listWrongAnswers": "6;3;4"
+        },
+        {
+            "id": "8d734785-e4a5-4df9-a203-64d0a578a703",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Qual número completa a sequência: 10, 9, 8, __?",
+            "correctAnswers": "7",
+            "listWrongAnswers": "6;8;5"
+        },
+        {
+            "id": "fb03ae84-29cd-4863-9fd8-76b4a7f93fac",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Se comemos 3 de 7 chocolates, quantos sobram?",
+            "correctAnswers": "4",
+            "listWrongAnswers": "3;5;6"
+        },
+        {
+            "id": "cdd6d1d9-613d-49d3-a465-600f96aa4237",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Quantos lados tem um quadrado?",
+            "correctAnswers": "4",
+            "listWrongAnswers": "3;5;6"
+        },
+        {
+            "id": "ca20357b-770d-4d57-a0e3-0b5a1f0f984d",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Se um ônibus tem 6 rodas, quantas rodas têm dois ônibus?",
+            "correctAnswers": "12",
+            "listWrongAnswers": "10;8;14"
+        },
+        {
+            "id": "3b60b324-f05f-4351-980c-be8ca2873328",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Quantos pés temos normalmente?",
+            "correctAnswers": "2",
+            "listWrongAnswers": "1;3;4"
+        },
+        {
+            "id": "15c1c285-8176-4d90-b92b-6aeabfbefddb",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Se um copo custa 2 reais, quanto custam 3 copos?",
+            "correctAnswers": "6",
+            "listWrongAnswers": "5;4;8"
+        },
+        {
+            "id": "e453eca4-433b-476a-86bb-7e5fa42e7e1b",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Quantos dias tem uma semana?",
+            "correctAnswers": "7",
+            "listWrongAnswers": "6;5;8"
+        },
+        {
+            "id": "de6ec754-ecd1-4a2b-9e59-d41a0abd3027",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Qual número vem antes do 6?",
+            "correctAnswers": "5",
+            "listWrongAnswers": "4;6;7"
+        },
+        {
+            "id": "96eda3c8-a81a-4125-bf9a-2279245aad75",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Se você tem 10 reais e gasta 7, quanto sobra?",
+            "correctAnswers": "3",
+            "listWrongAnswers": "2;4;5"
+        },
+        {
+            "id": "081a7147-ef88-43c1-9601-5564a27e8b12",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Qual número é o triplo de 2?",
+            "correctAnswers": "6",
+            "listWrongAnswers": "4;5;8"
+        },
+        {
+            "id": "1ffc03e8-37e5-47c1-b6d3-66cb07a8cdfe",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Qual desses números é par: 3, 5, 6, 7?",
+            "correctAnswers": "6",
+            "listWrongAnswers": "3;5;7"
+        },
+        {
+            "id": "f3835238-44f6-4027-bd48-a64f51bdd802",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Se Maria tem 6 figurinhas e perde 2, com quantas fica?",
+            "correctAnswers": "4",
+            "listWrongAnswers": "2;3;5"
+        },
+        {
+            "id": "390fe18d-170c-428e-86a2-3fb09da10e56",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Se todos os gatos são animais e alguns animais são pretos, então é possível que alguns gatos sejam pretos?",
+            "correctAnswers": "Sim",
+            "listWrongAnswers": "Não;Nunca;Apenas cachorros"
+        },
+        {
+            "id": "5f0a14d7-ae75-4002-9fc8-8b97fda5d3f9",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Maria é mais alta que João. João é mais alto que Pedro. Quem é o mais baixo?",
+            "correctAnswers": "Pedro",
+            "listWrongAnswers": "João;Maria;Todos têm a mesma altura"
+        },
+        {
+            "id": "0762b9a3-d0b3-49ed-bf00-25b6a0b799e2",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Se um objeto é quadrado, ele pode ter 3 lados?",
+            "correctAnswers": "Não",
+            "listWrongAnswers": "Sim;Depende;Se for pequeno, sim"
+        },
+        {
+            "id": "6c418651-b389-431a-94d9-c1aa3e3d9b66",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Ana é irmã de Bia. Bia é irmã de Carla. Quem também é irmã de Carla?",
+            "correctAnswers": "Ana",
+            "listWrongAnswers": "Bia;João;Maria"
+        },
+        {
+            "id": "ba4e0ce9-0db0-49d3-8a2b-7d5864a019bf",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Se hoje é segunda-feira, que dia será amanhã?",
+            "correctAnswers": "Terça-feira",
+            "listWrongAnswers": "Quarta-feira;Domingo;Segunda-feira"
+        },
+        {
+            "id": "5af8b99e-3449-412e-b0c4-ac2b4f53cd63",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Qual desses objetos usamos para cortar papel?",
+            "correctAnswers": "Tesoura",
+            "listWrongAnswers": "Colher;Lápis;Borracha"
+        },
+        {
+            "id": "e572c149-8a5a-410b-ad80-3b2299b5898a",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Se está chovendo, o que usamos para não nos molhar?",
+            "correctAnswers": "Guarda-chuva",
+            "listWrongAnswers": "Chapéu;Chinelo;Toalha"
+        },
+        {
+            "id": "74f83159-71f4-4dc9-96ec-e618d753f205",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Se temos que sair à noite, o que é importante acender no carro?",
+            "correctAnswers": "Farol",
+            "listWrongAnswers": "Rádio;Seta;Porta-malas"
+        },
+        {
+            "id": "757f292f-f9dc-4987-948d-193b8a0394e9",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Se Lucas é filho da mãe de Ana, o que Ana é de Lucas?",
+            "correctAnswers": "Irmã",
+            "listWrongAnswers": "Tia;Prima;Mãe"
+        },
+        {
+            "id": "cb59782c-158b-44da-8f8d-2f3b92e007b3",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Qual desses itens usamos para medir o tempo?",
+            "correctAnswers": "Relógio",
+            "listWrongAnswers": "Bússola;Sapato;Caderno"
+        },
+        {
+            "id": "49503bfc-ede6-4f3d-8cdd-c6edb5f43433",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Se todos os gatos são animais, e Mimi é um gato, então Mimi é um...?",
+            "correctAnswers": "animal",
+            "listWrongAnswers": "pássaro;peixe;pessoa"
+        },
+        {
+            "id": "4af11558-57c0-4279-8746-777df7bd4b99",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Qual objeto usamos para cortar papel: tesoura, colher, sapato ou toalha?",
+            "correctAnswers": "tesoura",
+            "listWrongAnswers": "colher;sapato;toalha"
+        },
+        {
+            "id": "1f971047-1b07-4c16-8b35-4606065eb28b",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Se hoje é segunda-feira, que dia será amanhã?",
+            "correctAnswers": "terça-feira",
+            "listWrongAnswers": "quarta-feira;domingo;sábado"
+        },
+        {
+            "id": "8ff637b3-47e9-4e1d-b117-3a499022303f",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Qual item não pertence ao grupo: banana, maçã, cadeira, uva?",
+            "correctAnswers": "cadeira",
+            "listWrongAnswers": "banana;maçã;uva"
+        },
+        {
+            "id": "aa774f56-6a38-4141-9355-4be79bfeeac4",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Se uma bola é maior que uma caixa, e a caixa é maior que um lápis, o que é menor?",
+            "correctAnswers": "lápis",
+            "listWrongAnswers": "bola;caixa;mesa"
+        },
+        {
+            "id": "2695fa8d-4c8a-44f6-8775-d729f2fd0f86",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "O que fazemos com uma escova de dentes?",
+            "correctAnswers": "escovar os dentes",
+            "listWrongAnswers": "pentear o cabelo;lavar o rosto;limpar o chão"
+        },
+        {
+            "id": "eaf54fb0-cc5a-42b1-ae49-a4b5f63199ec",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Se o sol aparece durante o dia, o que aparece à noite?",
+            "correctAnswers": "a lua",
+            "listWrongAnswers": "o sol;a chuva;o arco-íris"
+        },
+        {
+            "id": "a008003a-9ab8-46bf-983a-2a3e0e3e5ce3",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Qual desses é usado para escrever: lápis, prato, sapato ou copo?",
+            "correctAnswers": "lápis",
+            "listWrongAnswers": "prato;sapato;copo"
+        },
+        {
+            "id": "28ae4854-e445-466a-94fd-4dbec56ada45",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Se um pássaro pode voar, o que ele usa para isso?",
+            "correctAnswers": "asas",
+            "listWrongAnswers": "patas;orelhas;olhos"
+        },
+        {
+            "id": "a34e0f79-990c-4ff5-8000-1bc83b72f50a",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 1,
+            "statement": "Se temos uma chave e uma porta, o que a chave pode abrir?",
+            "correctAnswers": "a porta",
+            "listWrongAnswers": "a janela;o copo;o sofá"
+        },
+        {
+            "id": "0dc89a27-73cb-4ee2-b19f-de8ec07e06bb",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 2,
+            "statement": "Se um trem tem 3 vagões e cada vagão tem 4 bancos, quantos bancos há no total?",
+            "correctAnswers": "12",
+            "listWrongAnswers": "9;16;8"
+        },
+        {
+            "id": "c2d1547d-fea0-4ef3-bcbd-789d63a44175",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 2,
+            "statement": "Qual número completa a sequência: 2, 4, 6, __, 10?",
+            "correctAnswers": "8",
+            "listWrongAnswers": "7;6;9"
+        },
+        {
+            "id": "c4656acd-65ec-4cdd-9e67-41b79716918e",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 2,
+            "statement": "Se você tem 15 balas e dá 5 para um amigo, quantas ainda tem?",
+            "correctAnswers": "10",
+            "listWrongAnswers": "5;8;12"
+        },
+        {
+            "id": "d7de4a69-4d31-49d4-b3b8-fcc76507057f",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 2,
+            "statement": "Qual destes números é ímpar: 4, 6, 9, 2?",
+            "correctAnswers": "9",
+            "listWrongAnswers": "4;6;2"
+        },
+        {
+            "id": "13f751c5-ab01-4ae1-a35c-ab2776f70a99",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 2,
+            "statement": "Qual é a metade de 14?",
+            "correctAnswers": "7",
+            "listWrongAnswers": "6;8;10"
+        },
+        {
+            "id": "44f18f0c-5201-41f9-8678-b74287f969de",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 2,
+            "statement": "Se tenho 2 dúzias de ovos, quantos ovos eu tenho?",
+            "correctAnswers": "24",
+            "listWrongAnswers": "12;20;30"
+        },
+        {
+            "id": "28983255-088c-4b23-ab46-95e39c1e6f08",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 2,
+            "statement": "Qual número falta: 5, 10, 15, __, 25?",
+            "correctAnswers": "20",
+            "listWrongAnswers": "18;22;30"
+        },
+        {
+            "id": "e948a177-5f0b-4c88-bcf9-b2278f0029f3",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 2,
+            "statement": "Se uma caixa tem 4 fileiras com 3 bolas cada, quantas bolas há no total?",
+            "correctAnswers": "12",
+            "listWrongAnswers": "16;8;9"
+        },
+        {
+            "id": "8d665781-ec66-4d26-8917-488f0bd0efac",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 2,
+            "statement": "Qual número está entre 11 e 13?",
+            "correctAnswers": "12",
+            "listWrongAnswers": "11;13;14"
+        },
+        {
+            "id": "cbf85b7f-1d12-4b3a-850a-de5864708013",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 2,
+            "statement": "Se 3 crianças têm 3 brinquedos cada, quantos brinquedos há no total?",
+            "correctAnswers": "9",
+            "listWrongAnswers": "6;12;8"
+        },
+        {
+            "id": "bcc0f7fa-6909-4e83-be79-d0c3d6557ff7",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 2,
+            "statement": "Qual número é o dobro de 8?",
+            "correctAnswers": "16",
+            "listWrongAnswers": "14;18;12"
+        },
+        {
+            "id": "2e3305e6-6106-47fd-949f-bc4d5799a1da",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 2,
+            "statement": "Qual número completa a sequência: 30, 25, 20, __, 10?",
+            "correctAnswers": "15",
+            "listWrongAnswers": "12;18;20"
+        },
+        {
+            "id": "09598cf0-4d8a-4f8d-9217-a6c8dcf28e64",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 2,
+            "statement": "Se 5 lápis custam 10 reais, quanto custa 1 lápis?",
+            "correctAnswers": "2",
+            "listWrongAnswers": "5;1;3"
+        },
+        {
+            "id": "d92b5ca2-bf9f-4b1e-b754-7cb57e99be50",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 2,
+            "statement": "Se temos 3 caixas com 5 livros cada, quantos livros temos ao todo?",
+            "correctAnswers": "15",
+            "listWrongAnswers": "10;20;12"
+        },
+        {
+            "id": "1545829a-7b41-4fde-856d-f84fcc712675",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 2,
+            "statement": "Qual número é múltiplo de 4: 9, 12, 10 ou 15?",
+            "correctAnswers": "12",
+            "listWrongAnswers": "9;10;15"
+        },
+        {
+            "id": "edef84f0-f175-4440-9f86-b59fadd21679",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 2,
+            "statement": "Se 7 + 3 = 10, quanto é 10 - 7?",
+            "correctAnswers": "3",
+            "listWrongAnswers": "2;5;7"
+        },
+        {
+            "id": "395c7463-3d80-4c05-825c-2860f71983e4",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 2,
+            "statement": "Em uma fila com 8 pessoas, quantas estão antes da 5ª pessoa?",
+            "correctAnswers": "4",
+            "listWrongAnswers": "5;3;6"
+        },
+        {
+            "id": "4b7d4055-1a21-47a4-b69f-852c52c8bd25",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 2,
+            "statement": "Qual número completa a sequência: 1, 3, 6, 10, __?",
+            "correctAnswers": "15",
+            "listWrongAnswers": "14;12;13"
+        },
+        {
+            "id": "2fd21265-d3aa-4c70-a31d-761c683afd83",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 2,
+            "statement": "Se temos 18 doces e colocamos em grupos de 6, quantos grupos formamos?",
+            "correctAnswers": "3",
+            "listWrongAnswers": "6;4;2"
+        },
+        {
+            "id": "06553bbf-c1ca-459e-bec8-9ad6fdbb1784",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 2,
+            "statement": "Se Ana tem o dobro de figurinhas que João, e João tem 5, quantas tem Ana?",
+            "correctAnswers": "10",
+            "listWrongAnswers": "5;15;8"
+        },
+        {
+            "id": "e8a604f7-c829-4bb3-a7d3-a014da925e2e",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 2,
+            "statement": "Se todos os peixes vivem na água e o salmão é um peixe, onde vive o salmão?",
+            "correctAnswers": "na água",
+            "listWrongAnswers": "na terra;no céu;no mato"
+        },
+        {
+            "id": "9558d0a8-df2b-489f-99ca-98b2f66d3f2a",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 2,
+            "statement": "Qual é a próxima figura lógica na sequência: quadrado, círculo, quadrado, círculo, ___?",
+            "correctAnswers": "quadrado",
+            "listWrongAnswers": "triângulo;círculo;retângulo"
+        },
+        {
+            "id": "7950e680-5b39-42ec-aa08-8e184dde4319",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 2,
+            "statement": "Se uma girafa é mais alta que um cavalo, e o cavalo é mais alto que um cachorro, quem é o mais baixo?",
+            "correctAnswers": "cachorro",
+            "listWrongAnswers": "girafa;cavalo;pessoa"
+        },
+        {
+            "id": "23ca43b7-1df0-4485-8d13-9fc07bec4c34",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 2,
+            "statement": "O que tem pernas, mas não anda?",
+            "correctAnswers": "cadeira",
+            "listWrongAnswers": "cachorro;mesa;janela"
+        },
+        {
+            "id": "ff50357f-5922-4130-9d18-878712e9445f",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 2,
+            "statement": "Se o gelo derrete no calor, o que acontece com a água no frio?",
+            "correctAnswers": "ela congela",
+            "listWrongAnswers": "evapora;ferve;desaparece"
+        },
+        {
+            "id": "76e82586-2640-49cd-9a2a-9a80185ec71f",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 2,
+            "statement": "Qual é a palavra que representa algo que sobe, mas nunca desce?",
+            "correctAnswers": "idade",
+            "listWrongAnswers": "temperatura;escada;sol"
+        },
+        {
+            "id": "3090d7d3-19a1-423e-8767-d03ee81ff7da",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 2,
+            "statement": "Se um pato põe um ovo na fronteira entre dois países, a quem pertence o ovo?",
+            "correctAnswers": "patos não põem ovos",
+            "listWrongAnswers": "ao país A;ao país B;aos dois países"
+        },
+        {
+            "id": "b1eff580-827c-4a1e-b58d-b2c5b1fa9ae6",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 2,
+            "statement": "Qual dessas opções é diferente das outras: maçã, banana, laranja, carro?",
+            "correctAnswers": "carro",
+            "listWrongAnswers": "maçã;banana;laranja"
+        },
+        {
+            "id": "c25549ea-b4a6-4528-a39e-fbe1145a5dc8",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 2,
+            "statement": "Se um animal é um mamífero, então ele...",
+            "correctAnswers": "se alimenta com leite quando bebê",
+            "listWrongAnswers": "tem penas;vive na água;voa"
+        },
+        {
+            "id": "232e0758-860a-46ab-ab2d-b7dfab4f90cb",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 2,
+            "statement": "Qual palavra está fora do grupo: sapato, sandália, boné, bota?",
+            "correctAnswers": "boné",
+            "listWrongAnswers": "sapato;sandália;bota"
+        },
+        {
+            "id": "11f20df5-60c5-4a42-a26a-c26d4ddcf746",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 2,
+            "statement": "Se dois pássaros estão em uma árvore e um voa, quantos ficam?",
+            "correctAnswers": "um",
+            "listWrongAnswers": "dois;nenhum;tres"
+        },
+        {
+            "id": "c3eec16b-6422-41e2-9e5b-548ab1575a8b",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 2,
+            "statement": "Se uma semana tem 7 dias, quantos dias têm 2 semanas?",
+            "correctAnswers": "14",
+            "listWrongAnswers": "12;10;15"
+        },
+        {
+            "id": "625bd422-0e2d-458c-addf-d519915475b0",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 2,
+            "statement": "Qual desses não pertence ao grupo: pedra, tijolo, maçã, areia?",
+            "correctAnswers": "maçã",
+            "listWrongAnswers": "pedra;tijolo;areia"
+        },
+        {
+            "id": "0c1ed09c-5574-40f8-a5ba-ea39f749a2a6",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 2,
+            "statement": "Qual número completa a lógica: 2, 4, 8, 16, __?",
+            "correctAnswers": "32",
+            "listWrongAnswers": "20;24;30"
+        },
+        {
+            "id": "a38d1f19-45b9-4707-97c9-bced14f17306",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 2,
+            "statement": "Se hoje é quarta e depois de amanhã é sexta, que dia foi ontem?",
+            "correctAnswers": "terça",
+            "listWrongAnswers": "segunda;domingo;quinta"
+        },
+        {
+            "id": "57c7b762-0c36-4bf8-b004-e9f63bda1848",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 2,
+            "statement": "Se um ônibus pode levar 20 pessoas sentadas e 10 em pé, qual a capacidade total?",
+            "correctAnswers": "30",
+            "listWrongAnswers": "20;25;40"
+        },
+        {
+            "id": "d6a4b6dc-94ca-4c8c-b249-249806478da4",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 2,
+            "statement": "Qual desses objetos usamos para ver melhor: lanterna, lupa, panela, chinelo?",
+            "correctAnswers": "lupa",
+            "listWrongAnswers": "lanterna;panela;chinelo"
+        },
+        {
+            "id": "0368828b-da3a-4bc2-a787-196431c91f2f",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 2,
+            "statement": "Se João é mais velho que Ana, e Ana é mais velha que Pedro, quem é o mais novo?",
+            "correctAnswers": "Pedro",
+            "listWrongAnswers": "Ana;João;os três são iguais"
+        },
+        {
+            "id": "4d8baaf1-2870-4df4-a59d-d1b78d0b590d",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 2,
+            "statement": "Qual é o próximo número da sequência: 1, 4, 9, 16, __?",
+            "correctAnswers": "25",
+            "listWrongAnswers": "20;22;30"
+        },
+        {
+            "id": "e61bc76d-ed45-45dd-a92e-0049ac581dd8",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 2,
+            "statement": "Se tenho 5 pares de meias, quantas meias eu tenho?",
+            "correctAnswers": "10",
+            "listWrongAnswers": "5;8;12"
+        },
+        {
+            "id": "d9ed780e-74c8-458e-ba91-4431316b9666",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 3,
+            "statement": "Se um trem percorre 150 km em 3 horas, mantendo a mesma velocidade, quantos quilômetros ele percorrerá em 5 horas?",
+            "correctAnswers": "250",
+            "listWrongAnswers": "300;200;225"
+        },
+        {
+            "id": "b791b675-f399-4c4a-b172-465e819d047c",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 3,
+            "statement": "Uma caixa contém 5 sacos. Cada saco tem 3 pacotes e cada pacote tem 4 balas. Quantas balas há no total?",
+            "correctAnswers": "60",
+            "listWrongAnswers": "40;45;55"
+        },
+        {
+            "id": "f0405330-adf9-407e-a9f2-17d9650b2467",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 3,
+            "statement": "Qual número completa a sequência: 1, 4, 9, 16, 25, __?",
+            "correctAnswers": "36",
+            "listWrongAnswers": "30;40;49"
+        },
+        {
+            "id": "e8b52718-ee58-4193-8f6a-cfe4a05ebd1a",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 3,
+            "statement": "Pedro tem o dobro da idade de Ana. Se Ana tem 6 anos, quantos anos Pedro terá quando Ana tiver 12?",
+            "correctAnswers": "24",
+            "listWrongAnswers": "18;22;20"
+        },
+        {
+            "id": "c72aba58-6f1a-4bdc-b8ff-148e1a457ad0",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 3,
+            "statement": "Se um número é múltiplo de 3 e de 4 ao mesmo tempo, qual o menor número maior que 10 com essa propriedade?",
+            "correctAnswers": "12",
+            "listWrongAnswers": "15;16;18"
+        },
+        {
+            "id": "34158c8c-a0a5-417a-b69a-498310aed005",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 3,
+            "statement": "João leu 15 páginas de um livro por dia. Em quantos dias ele terminará um livro de 225 páginas?",
+            "correctAnswers": "15",
+            "listWrongAnswers": "12;14;16"
+        },
+        {
+            "id": "b93b66c5-1055-49e4-a721-dbc9681802a1",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 3,
+            "statement": "Uma escada tem 12 degraus. Se a cada 3 degraus há um descanso, quantos descansos existem da base ao topo?",
+            "correctAnswers": "3",
+            "listWrongAnswers": "4;2;5"
+        },
+        {
+            "id": "3f89dd6b-a362-4ac7-8a07-717886f4f2b7",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 3,
+            "statement": "Qual é a soma dos números pares entre 1 e 10, incluindo o 10?",
+            "correctAnswers": "30",
+            "listWrongAnswers": "28;32;36"
+        },
+        {
+            "id": "678de328-5b3b-46fe-a134-2fc09a52e537",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 3,
+            "statement": "Se um fazendeiro possui 4 cercas de 25 metros cada, qual é o perímetro total cercado?",
+            "correctAnswers": "100",
+            "listWrongAnswers": "90;110;120"
+        },
+        {
+            "id": "95a98434-bd53-43be-9f2e-e105b7cfef10",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 3,
+            "statement": "Um retângulo tem 8 m de comprimento e 3 m de largura. Qual sua área?",
+            "correctAnswers": "24",
+            "listWrongAnswers": "22;26;20"
+        },
+        {
+            "id": "f90086c3-94ae-489a-8fb8-529b37842f0d",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 3,
+            "statement": "Quantos múltiplos de 5 existem entre 1 e 50, incluindo o 50?",
+            "correctAnswers": "10",
+            "listWrongAnswers": "11;9;12"
+        },
+        {
+            "id": "9a8dfb00-c271-4029-9713-3592e65dee0f",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 3,
+            "statement": "Um objeto custa 120 reais com 20% de desconto. Qual é o valor do desconto?",
+            "correctAnswers": "24",
+            "listWrongAnswers": "20;18;22"
+        },
+        {
+            "id": "ef04e7cb-9347-4ba4-b0d4-2a2ffe7c22ad",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 3,
+            "statement": "Qual é a média aritmética dos números: 6, 8, 10, 12 e 14?",
+            "correctAnswers": "10",
+            "listWrongAnswers": "9;11;12"
+        },
+        {
+            "id": "ae364cf8-2ec7-45fa-83bc-b69c6b8b7194",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 3,
+            "statement": "Um número somado com seu dobro é igual a 36. Qual é esse número?",
+            "correctAnswers": "12",
+            "listWrongAnswers": "10;14;16"
+        },
+        {
+            "id": "b36b1e46-22ef-492e-a88d-dcead7834a4f",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 3,
+            "statement": "Quantos segundos há em 2 horas?",
+            "correctAnswers": "7200",
+            "listWrongAnswers": "3600;6000;9000"
+        },
+        {
+            "id": "41f97eb0-fba1-4107-9ffb-9fc5bb52c60a",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 3,
+            "statement": "Se 3 pessoas juntas têm 72 anos e duas delas têm 25 e 18 anos, qual a idade da terceira?",
+            "correctAnswers": "29",
+            "listWrongAnswers": "30;28;31"
+        },
+        {
+            "id": "209fb07b-21e2-4c5b-912c-e603b30db497",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 3,
+            "statement": "Se o dobro de um número subtraído de 50 é igual a 10, qual é esse número?",
+            "correctAnswers": "20",
+            "listWrongAnswers": "15;18;22"
+        },
+        {
+            "id": "e6b8e832-70dd-40a0-93af-bd6352ceadde",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 3,
+            "statement": "Quantos lados tem a soma dos lados de dois quadrados e três triângulos?",
+            "correctAnswers": "18",
+            "listWrongAnswers": "20;16;22"
+        },
+        {
+            "id": "722c1274-85eb-4d42-8dcd-01722cfdea9c",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 3,
+            "statement": "Um número multiplicado por 5 resulta em 135. Qual é esse número?",
+            "correctAnswers": "27",
+            "listWrongAnswers": "25;26;28"
+        },
+        {
+            "id": "b126c855-1efe-4c38-8c1d-ce3f168a256e",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 3,
+            "statement": "Se cada aluno de uma turma tem 3 cadernos e há 12 alunos, quantos cadernos há no total?",
+            "correctAnswers": "36",
+            "listWrongAnswers": "30;42;33"
+        },
+        {
+            "id": "9c8af356-c6ca-45f3-969b-80d4a6261ea0",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 3,
+            "statement": "Se todas as laranjas são frutas e algumas frutas são doces, podemos dizer que algumas laranjas são doces?",
+            "correctAnswers": "não necessariamente",
+            "listWrongAnswers": "sim;não;nunca"
+        },
+        {
+            "id": "504d92f4-1603-4e5a-8818-70f15b804a5d",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 3,
+            "statement": "Ana é mais alta que Beatriz. Beatriz é mais alta que Carla. Quem é a mais baixa?",
+            "correctAnswers": "Carla",
+            "listWrongAnswers": "Ana;Beatriz;as três são iguais"
+        },
+        {
+            "id": "2603d047-36f6-4a0c-8c3d-8888caf40c2d",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 3,
+            "statement": "Se hoje é terça-feira e depois de 10 dias será sexta-feira, que dia da semana foi há 3 dias?",
+            "correctAnswers": "sábado",
+            "listWrongAnswers": "domingo;sexta;segunda"
+        },
+        {
+            "id": "42c8a051-f8aa-4926-be65-e619efbbf963",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 3,
+            "statement": "Se Pedro tem três vezes a idade de Lucas e juntos eles têm 48 anos, qual é a idade de Lucas?",
+            "correctAnswers": "12",
+            "listWrongAnswers": "16;14;10"
+        },
+        {
+            "id": "48e8413d-2efb-4870-b705-01abd87d02ef",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 3,
+            "statement": "Qual palavra completa logicamente a sequência: sol, lua, sol, lua, __?",
+            "correctAnswers": "sol",
+            "listWrongAnswers": "lua;chuva;nuvem"
+        },
+        {
+            "id": "dc3583e9-5ac8-40c0-b7d5-ed91cb589c54",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 3,
+            "statement": "Se A > B, B > C, e C > D, então qual das opções é verdadeira?",
+            "correctAnswers": "A > D",
+            "listWrongAnswers": "C > A;B > A;D > B"
+        },
+        {
+            "id": "bf8c58dc-d221-4956-9ae4-3919be882897",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 3,
+            "statement": "Qual é o próximo número da sequência lógica: 2, 4, 7, 11, 16, __?",
+            "correctAnswers": "22",
+            "listWrongAnswers": "21;24;20"
+        },
+        {
+            "id": "c1266760-ad96-4c8d-8c9d-7de0711e1e32",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 3,
+            "statement": "Todos os carros da cor vermelha estão na garagem. O carro de Paulo está na garagem. Podemos afirmar que o carro de Paulo é vermelho?",
+            "correctAnswers": "não",
+            "listWrongAnswers": "sim;com certeza;não se sabe"
+        },
+        {
+            "id": "1defcb18-7bab-4fb1-b5ee-659e7d32b140",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 3,
+            "statement": "Se um número é ímpar e seu dobro é 18, qual é esse número?",
+            "correctAnswers": "9",
+            "listWrongAnswers": "6;10;8"
+        },
+        {
+            "id": "0c4d3218-e30f-44ee-a870-45af99989c61",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 3,
+            "statement": "Três irmãos têm idades consecutivas e somadas dão 45. Qual é a idade do irmão do meio?",
+            "correctAnswers": "15",
+            "listWrongAnswers": "14;13;16"
+        },
+        {
+            "id": "a78f78d0-3932-4040-9891-d54fc8b6cfd0",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 3,
+            "statement": "Se em uma gaveta há 10 pares de meias e você pega 11 meias no escuro, o mínimo garantido de pares é:",
+            "correctAnswers": "5",
+            "listWrongAnswers": "4;6;3"
+        },
+        {
+            "id": "72f7fbac-4001-4dad-9870-4b20cf40dde9",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 3,
+            "statement": "Se hoje é quarta-feira, que dia da semana será daqui a 100 dias?",
+            "correctAnswers": "sexta-feira",
+            "listWrongAnswers": "quinta-feira;sábado;quarta-feira"
+        },
+        {
+            "id": "f77699af-668d-4ade-b28a-7cfdb3302f29",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 3,
+            "statement": "Se você troca 5 moedas de 10 centavos por moedas de 25 centavos, quantas moedas recebe?",
+            "correctAnswers": "2",
+            "listWrongAnswers": "1;3;4"
+        },
+        {
+            "id": "635e4329-2018-42a0-9eca-73f3941afd63",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 3,
+            "statement": "Em uma competição, João ficou à frente de Carlos e atrás de Lucas. Quem ficou em segundo lugar se só havia três participantes?",
+            "correctAnswers": "João",
+            "listWrongAnswers": "Lucas;Carlos;ninguém sabe"
+        },
+        {
+            "id": "50862327-9d86-4d84-8fcf-725df847fc21",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 3,
+            "statement": "Qual sequência representa corretamente os múltiplos de 3 em ordem crescente?",
+            "correctAnswers": "3, 6, 9, 12",
+            "listWrongAnswers": "3, 5, 9, 11;2, 4, 6, 8;4, 7, 10, 13"
+        },
+        {
+            "id": "3cf51719-1680-4eeb-a9d8-f2ababb40b0e",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 3,
+            "statement": "Se você tem 3 pares de tênis, quantos calçados você tem?",
+            "correctAnswers": "6",
+            "listWrongAnswers": "3;4;5"
+        },
+        {
+            "id": "0cc8fad8-3f8e-46e3-95dc-412594fd18d5",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 3,
+            "statement": "Qual número completa a sequência: 1, 3, 6, 10, 15, __?",
+            "correctAnswers": "21",
+            "listWrongAnswers": "20;18;24"
+        },
+        {
+            "id": "22993069-d77d-4283-b3ba-0ba335c1a72c",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 3,
+            "statement": "Se 5 crianças podem plantar 5 árvores em 5 dias, quantas árvores 1 criança planta em 5 dias?",
+            "correctAnswers": "1",
+            "listWrongAnswers": "5;2;0"
+        },
+        {
+            "id": "8e9222ba-28aa-4199-98e1-51c869718f4e",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 3,
+            "statement": "Qual é o menor número positivo que é divisível por 2, 3 e 4 ao mesmo tempo?",
+            "correctAnswers": "12",
+            "listWrongAnswers": "6;8;10"
+        },
+        {
+            "id": "c4c2ad38-32e9-48d9-859a-a93b08ee76ab",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 3,
+            "statement": "Qual é a próxima letra na sequência: A, C, F, J, O, __?",
+            "correctAnswers": "U",
+            "listWrongAnswers": "S;T;V"
+        },
+        {
+            "id": "f6b0c188-1e38-4019-9f99-6c37dcdf1d58",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 4,
+            "statement": "Qual número falta na sequência: 2, 6, 12, 20, __, 42?",
+            "correctAnswers": "30",
+            "listWrongAnswers": "32;28;36"
+        },
+        {
+            "id": "0ee58502-5048-4c41-8741-997b5ee2da7c",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 4,
+            "statement": "Se um relógio atrasa 5 minutos por hora, quanto tempo ele atrasará após 6 horas?",
+            "correctAnswers": "30",
+            "listWrongAnswers": "25;35;40"
+        },
+        {
+            "id": "00ec9710-6d35-4820-9e62-0315d18cfc01",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 4,
+            "statement": "O dobro de um número somado a 8 resulta em 26. Qual é o número?",
+            "correctAnswers": "9",
+            "listWrongAnswers": "8;10;11"
+        },
+        {
+            "id": "0663e9cc-a557-49c9-a3e3-8007d44950e1",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 4,
+            "statement": "Um número subtraído da metade de si mesmo é igual a 18. Qual é esse número?",
+            "correctAnswers": "36",
+            "listWrongAnswers": "30;40;28"
+        },
+        {
+            "id": "b5d15d52-ed33-4a2f-8373-58dd7d462e83",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 4,
+            "statement": "Se cada lado de um quadrado mede 6 cm, qual é o perímetro do quadrado?",
+            "correctAnswers": "24",
+            "listWrongAnswers": "12;18;20"
+        },
+        {
+            "id": "ae24eba5-49b5-4c29-ba9f-02c10b61b040",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 4,
+            "statement": "O produto de dois números é 72. Se um deles é 8, qual é o outro?",
+            "correctAnswers": "9",
+            "listWrongAnswers": "6;12;8"
+        },
+        {
+            "id": "6c2cc1bd-10e5-40bc-a52e-40fdad7b2386",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 4,
+            "statement": "A soma de três números consecutivos é 81. Qual é o maior deles?",
+            "correctAnswers": "28",
+            "listWrongAnswers": "27;26;29"
+        },
+        {
+            "id": "8b2517eb-c3dc-4d16-a21a-9304d88476f6",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 4,
+            "statement": "Uma sala tem 5 fileiras de 8 cadeiras. Metade das cadeiras está ocupada. Quantas cadeiras estão vazias?",
+            "correctAnswers": "20",
+            "listWrongAnswers": "18;22;24"
+        },
+        {
+            "id": "c7631688-3e60-40cf-8098-adb0f122d1ad",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 4,
+            "statement": "Se a terça parte de um número é 7, qual é esse número?",
+            "correctAnswers": "21",
+            "listWrongAnswers": "14;24;18"
+        },
+        {
+            "id": "eff26b32-de18-45fc-a783-4db12627b8a9",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 4,
+            "statement": "Um retângulo tem o dobro da largura em relação à altura. Se a altura é 5 cm, qual é o perímetro?",
+            "correctAnswers": "30",
+            "listWrongAnswers": "25;35;40"
+        },
+        {
+            "id": "00de3fe3-27e0-4fa8-981d-a4e7e463a74d",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 4,
+            "statement": "Quantos números pares existem entre 10 e 30, excluindo os extremos?",
+            "correctAnswers": "9",
+            "listWrongAnswers": "10;8;11"
+        },
+        {
+            "id": "a4d146bb-552d-4084-a603-da31958f88a6",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 4,
+            "statement": "Qual número completa a sequência lógica: 1, 2, 6, 24, __?",
+            "correctAnswers": "120",
+            "listWrongAnswers": "100;140;110"
+        },
+        {
+            "id": "1654a99b-994a-446d-ade6-aab125806f3b",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 4,
+            "statement": "Se um trabalhador faz 3 peças por hora, quantas ele faz em 8 horas e meia?",
+            "correctAnswers": "25",
+            "listWrongAnswers": "26;24;27"
+        },
+        {
+            "id": "5ada256d-10b2-4b29-8c05-3adf1f2e1193",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 4,
+            "statement": "Em um triângulo equilátero, cada ângulo mede quantos graus?",
+            "correctAnswers": "60",
+            "listWrongAnswers": "45;90;30"
+        },
+        {
+            "id": "0ebd02db-13c4-48e6-9543-bfcc980bbabd",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 4,
+            "statement": "Se dobrarmos um número e subtrairmos 10, obtemos 26. Qual é o número?",
+            "correctAnswers": "18",
+            "listWrongAnswers": "16;20;14"
+        },
+        {
+            "id": "f7e9874c-842f-49d3-99d4-ad1eba1f9032",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 4,
+            "statement": "Se 15% de um número é 12, qual é o número?",
+            "correctAnswers": "80",
+            "listWrongAnswers": "90;100;70"
+        },
+        {
+            "id": "62872a84-6822-4aa3-9e4c-bf9211c12857",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 4,
+            "statement": "Qual é a média dos números: 15, 20, 25, 30?",
+            "correctAnswers": "22.5",
+            "listWrongAnswers": "20;25;23"
+        },
+        {
+            "id": "22cd6eee-3e60-4cc3-857f-2393ad2a048c",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 4,
+            "statement": "Qual número é o quadrado de 7 somado com 2?",
+            "correctAnswers": "51",
+            "listWrongAnswers": "49;53;56"
+        },
+        {
+            "id": "8d3ca01b-e433-4395-98e3-c7b9f6458737",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 4,
+            "statement": "Um número dividido por 5 é igual a 3 vezes 2. Qual é o número?",
+            "correctAnswers": "30",
+            "listWrongAnswers": "15;20;25"
+        },
+        {
+            "id": "b5e05de0-8e63-4c89-97a3-8e84181ae73e",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 4,
+            "statement": "Qual é o próximo número da sequência: 3, 9, 27, 81, __?",
+            "correctAnswers": "243",
+            "listWrongAnswers": "162;121;225"
+        },
+        {
+            "id": "19da3d7a-1294-459b-8156-c7a229dcc17b",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 4,
+            "statement": "Em uma escola, todos os professores de matemática usam óculos. Maria é professora da escola, mas não usa óculos. O que podemos concluir?",
+            "correctAnswers": "Maria não é professora de matemática",
+            "listWrongAnswers": "Maria é professora de matemática;Maria não é professora;Não é possível saber"
+        },
+        {
+            "id": "0fb7501e-4795-4041-b0d2-2199db42d1a7",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 4,
+            "statement": "João, Carlos e Pedro estão em uma fila. João está à frente de Carlos, que está à frente de Pedro. Quem está no meio da fila?",
+            "correctAnswers": "Carlos",
+            "listWrongAnswers": "João;Pedro;Não é possível saber"
+        },
+        {
+            "id": "9b3a11ce-e491-46e2-a933-b5a03b8ee9ab",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 4,
+            "statement": "Um número é dividido por 4. O resultado é 3 a menos que a metade desse mesmo número. Qual é o número?",
+            "correctAnswers": "12",
+            "listWrongAnswers": "10;14;16"
+        },
+        {
+            "id": "f5d6a7be-981a-4e53-9026-dbc3aef56baa",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 4,
+            "statement": "Se hoje é quinta-feira e o dia 1º do mês caiu em uma terça-feira, que dia será o dia 15?",
+            "correctAnswers": "terça-feira",
+            "listWrongAnswers": "quinta-feira;quarta-feira;segunda-feira"
+        },
+        {
+            "id": "7b57a3b2-9104-4ca2-8726-c7bf788ac742",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 4,
+            "statement": "Quatro amigos (A, B, C e D) sentam-se lado a lado. A não está ao lado de D. B está entre C e D. Qual a única posição possível para a ordem dos amigos?",
+            "correctAnswers": "A, C, B, D",
+            "listWrongAnswers": "C, A, B, D;A, B, C, D;B, C, A, D"
+        },
+        {
+            "id": "090bf8cd-e6ed-4f05-8fc2-847f827c5491",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 4,
+            "statement": "Paulo está olhando para Ana. Ana está olhando para Bruno. Paulo é casado, Bruno é solteiro. Podemos afirmar que uma pessoa casada está olhando para uma solteira?",
+            "correctAnswers": "sim",
+            "listWrongAnswers": "não;depende;não é possível saber"
+        },
+        {
+            "id": "43b3a37e-a024-4462-9cf8-2b416c3c21e1",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 4,
+            "statement": "Se todos os livros na estante são azuis e alguns livros azuis têm capa dura, podemos afirmar que:",
+            "correctAnswers": "alguns livros com capa dura são azuis",
+            "listWrongAnswers": "todos os livros com capa dura são azuis;nenhum livro azul tem capa dura;não há livros com capa dura"
+        },
+        {
+            "id": "42efd0e5-a5c9-4da8-bbe9-e52a2e84e8bd",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 4,
+            "statement": "Carlos sempre mente às segundas, terças e quartas. Hoje ele disse: 'Ontem eu menti'. Se ele está dizendo a verdade, que dia é hoje?",
+            "correctAnswers": "quinta-feira",
+            "listWrongAnswers": "terça-feira;quarta-feira;segunda-feira"
+        },
+        {
+            "id": "80fccfde-fe41-4d63-bc00-5cf15f59419a",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 4,
+            "statement": "Em uma gaveta há 6 meias brancas, 4 pretas e 2 azuis. Quantas meias no mínimo devem ser tiradas no escuro para garantir um par da mesma cor?",
+            "correctAnswers": "4",
+            "listWrongAnswers": "2;3;5"
+        },
+        {
+            "id": "644ab253-5dee-410c-9c61-6d9e3896e601",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 4,
+            "statement": "Em uma sequência de números, cada número é a soma dos dois anteriores. Se a sequência começa com 1 e 3, qual é o quinto número?",
+            "correctAnswers": "15",
+            "listWrongAnswers": "12;10;18"
+        },
+        {
+            "id": "0d396e68-62f0-4f47-8fff-d83c71596b65",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 4,
+            "statement": "Lúcia é mais velha que Marcos. Marcos é mais novo que Juliana. Juliana é mais nova que Lúcia. Quem é a mais nova?",
+            "correctAnswers": "Marcos",
+            "listWrongAnswers": "Juliana;Lúcia;Não é possível saber"
+        },
+        {
+            "id": "82017b1a-3e8e-4249-909b-af8980187982",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 4,
+            "statement": "Três irmãos compartilham um quarto com duas camas. Um deles dorme no chão todas as noites. Quantas diferentes formas existem para revezar quem dorme no chão em três noites?",
+            "correctAnswers": "6",
+            "listWrongAnswers": "3;4;9"
+        },
+        {
+            "id": "7fc6906a-be44-4000-b49a-d0f9c949b73a",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 4,
+            "statement": "Numa competição, Maria chegou depois de João, mas antes de Paula. Paula não ficou em último. Quem venceu?",
+            "correctAnswers": "João",
+            "listWrongAnswers": "Maria;Paula;Não é possível saber"
+        },
+        {
+            "id": "f6d71839-b3ff-453b-879e-f632bad183c1",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 4,
+            "statement": "Se um trem sai de uma cidade a 80 km/h e outro sai da mesma cidade 2 horas depois a 100 km/h, em quanto tempo o segundo alcança o primeiro?",
+            "correctAnswers": "8 horas",
+            "listWrongAnswers": "6 horas;10 horas;12 horas"
+        },
+        {
+            "id": "2a8bdce0-d9b7-4600-8e89-261291d1fcda",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 4,
+            "statement": "Um cofre possui um código de 3 números. Sabemos que: 1) o número 2 está na posição correta; 2) o número 5 não está na sequência; 3) o número 7 está na sequência, mas não na posição correta. Qual das sequências é possível?",
+            "correctAnswers": "7, 2, 3",
+            "listWrongAnswers": "2, 5, 7;5, 2, 7;2, 7, 3"
+        },
+        {
+            "id": "0326d1e8-bd3f-4b07-8dfb-dbcc4bd5dab5",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 4,
+            "statement": "Se três lâmpadas são controladas por três interruptores em outra sala, qual é o menor número de vezes que você precisa ir até a sala das lâmpadas para descobrir qual interruptor liga qual lâmpada?",
+            "correctAnswers": "1",
+            "listWrongAnswers": "2;3;depende"
+        },
+        {
+            "id": "b25fb656-baff-415c-822c-282bdcf3bde1",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 4,
+            "statement": "Você vê 4 casas em fila: uma vermelha, uma azul, uma verde e uma branca. A verde está à esquerda da azul e à direita da vermelha. Qual é a ordem correta da esquerda para a direita?",
+            "correctAnswers": "vermelha, verde, azul, branca",
+            "listWrongAnswers": "vermelha, azul, verde, branca;verde, vermelha, azul, branca;vermelha, azul, branca, verde"
+        },
+        {
+            "id": "99143bac-6e2e-4907-8619-8c726d3ce0a5",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 4,
+            "statement": "Se uma mãe tem 3 filhos e a soma das idades deles é 30, e o produto é 120, sabendo que o mais velho toca piano, quais são as idades?",
+            "correctAnswers": "2, 5, 6",
+            "listWrongAnswers": "3, 4, 5;1, 6, 6;2, 2, 15"
+        },
+        {
+            "id": "d3fa3032-1676-438f-bdd5-c0faeb9bda73",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 4,
+            "statement": "Você entra numa sala com 3 interruptores. Apenas um liga uma lâmpada em outra sala. Você pode ir uma única vez até a outra sala. Como saber qual interruptor liga a lâmpada?",
+            "correctAnswers": "ligue um, espere, desligue e ligue outro",
+            "listWrongAnswers": "ligue os três juntos;vá testando um por um;ligue todos e vá ver"
+        },
+        {
+            "id": "88c456ac-34fc-4270-a144-e79a0ed8aa0e",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 4,
+            "statement": "Se dois homens demoram 2 horas para cavar um buraco, quanto tempo levarão 4 homens para cavar dois buracos do mesmo tamanho?",
+            "correctAnswers": "2 horas",
+            "listWrongAnswers": "1 hora;4 horas;3 horas"
+        },
+        {
+            "id": "5e32db94-6657-4de4-b555-5c5c85e4af36",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 5,
+            "statement": "Um fazendeiro precisa atravessar um rio com uma raposa, uma galinha e um saco de milho. Ele só pode levar um de cada vez. Se deixar a raposa com a galinha, ela a come. Se deixar a galinha com o milho, ela come o milho. Como ele pode atravessar com segurança?",
+            "correctAnswers": "Leva a galinha, volta, leva a raposa, traz a galinha, leva o milho e por fim a galinha.",
+            "listWrongAnswers": "Leva o milho, volta, leva a galinha, traz o milho, leva a raposa e por fim o milho.;Leva a raposa, volta, leva o milho, volta e leva a galinha.;Leva a galinha, volta, leva o milho, traz a galinha, leva a raposa e volta."
+        },
+        {
+            "id": "38cf29da-c0e0-4552-a652-858d2efd8c49",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 5,
+            "statement": "Você tem 3 balanças e 8 moedas. Uma moeda é falsa e mais leve. Qual é o menor número de pesagens necessário para descobrir a falsa?",
+            "correctAnswers": "2",
+            "listWrongAnswers": "1;3;4"
+        },
+        {
+            "id": "d44a44ee-d0a3-4911-a7b1-200e04f4ae1b",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 5,
+            "statement": "Um número é tal que quando multiplicado por 3 e somado a 12 resulta em 75. Qual é o número?",
+            "correctAnswers": "21",
+            "listWrongAnswers": "20;22;18"
+        },
+        {
+            "id": "1e3f98cd-9469-437d-adb0-180609592bf5",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 5,
+            "statement": "Há 100 pessoas em uma sala. Cada uma aperta a mão de todas as outras uma única vez. Quantos apertos de mão ocorrem no total?",
+            "correctAnswers": "4950",
+            "listWrongAnswers": "5000;4850;4900"
+        },
+        {
+            "id": "2a7f09b7-1253-4004-b824-d3fd26ca839d",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 5,
+            "statement": "Se 3 máquinas produzem 3 peças em 3 minutos, quanto tempo levarão 100 máquinas para produzir 100 peças?",
+            "correctAnswers": "3",
+            "listWrongAnswers": "100;1;30"
+        },
+        {
+            "id": "225042a5-2622-484c-baf1-ec130f511e3c",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 5,
+            "statement": "Qual é o menor número inteiro positivo que ao ser dividido por 2, 3, 4, 5 e 6 deixa resto 1 em todas as divisões?",
+            "correctAnswers": "61",
+            "listWrongAnswers": "60;66;51"
+        },
+        {
+            "id": "3051f07e-c6f6-4a3d-811e-ced84591a697",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 5,
+            "statement": "Você tem dois baldes: um de 5 litros e outro de 3 litros. Como medir exatamente 4 litros de água?",
+            "correctAnswers": "Encha o de 3, despeje no de 5, encha o de 3 de novo, complete o de 5 e sobra 1 no de 3.",
+            "listWrongAnswers": "Encha o de 5, despeje no de 3 e jogue fora o restante;Encha o de 3, despeje no de 5 e jogue fora o que sobrou;Encha ambos e divida igualmente"
+        },
+        {
+            "id": "7e02203b-1e1b-4fd1-92da-d5cd9ce12efb",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 5,
+            "statement": "Em um grupo, cada pessoa aperta a mão das outras uma vez. Se houve 66 apertos de mão, quantas pessoas havia no grupo?",
+            "correctAnswers": "12",
+            "listWrongAnswers": "11;13;14"
+        },
+        {
+            "id": "8b858e97-b025-4fc1-b837-3795c2f971aa",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 5,
+            "statement": "Qual é o próximo número da sequência: 1, 1, 2, 3, 5, 8, 13, __?",
+            "correctAnswers": "21",
+            "listWrongAnswers": "19;20;22"
+        },
+        {
+            "id": "1771ef07-e9e3-41a2-bc7a-698b9e32f731",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 5,
+            "statement": "Você está em uma sala com duas portas. Uma leva à liberdade e outra à morte. Dois guardas: um sempre mente, o outro sempre diz a verdade. Você pode fazer uma pergunta a um deles. Qual pergunta garante que você escolha a porta certa?",
+            "correctAnswers": "Se eu perguntasse ao outro guarda qual porta leva à liberdade, qual ele apontaria?",
+            "listWrongAnswers": "Qual porta leva à liberdade?;A outra guarda diz a verdade?;Você mente?"
+        },
+        {
+            "id": "806705d8-3016-4d05-8455-b8d346011b92",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 5,
+            "statement": "Um número é tal que o triplo dele somado ao seu dobro é igual a 40. Qual é o número?",
+            "correctAnswers": "8",
+            "listWrongAnswers": "6;7;9"
+        },
+        {
+            "id": "d7c08db9-28f9-4eff-86ea-87741cd90f80",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 5,
+            "statement": "Você tem 10 sacos com moedas. Um deles contém moedas falsas que pesam 9g cada. As verdadeiras pesam 10g. Usando uma balança apenas uma vez, como identificar o saco com moedas falsas?",
+            "correctAnswers": "Pese 1 de um saco, 2 de outro, até 10 do último. A diferença em gramas revela o saco.",
+            "listWrongAnswers": "Pese um saco por vez;Compare dois sacos por vez;Escolha o mais leve"
+        },
+        {
+            "id": "31ead835-31b3-479f-ac17-cfac180a22c2",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 5,
+            "statement": "Quantos números inteiros existem entre 1 e 100 que são múltiplos de 3 ou de 5?",
+            "correctAnswers": "47",
+            "listWrongAnswers": "45;50;40"
+        },
+        {
+            "id": "a23a0d38-b4a8-42b7-acea-23d9c21851e6",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 5,
+            "statement": "Três pessoas dividem um bolo igualmente. Cada uma corta sua parte em três pedaços. Quantas partes há no total?",
+            "correctAnswers": "9",
+            "listWrongAnswers": "6;3;12"
+        },
+        {
+            "id": "0e5ed3fd-c6f5-4fb4-a927-267f66a25d5e",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 5,
+            "statement": "Qual número de três dígitos é igual à soma dos cubos de seus próprios dígitos? (Ex: 153 = 1³ + 5³ + 3³)",
+            "correctAnswers": "153",
+            "listWrongAnswers": "370;371;407"
+        },
+        {
+            "id": "d6ce2de1-663a-4884-ac93-adcfc36c3e70",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 5,
+            "statement": "Uma loja dá 1 selo a cada 10 reais gastos. A cada 5 selos, o cliente ganha 1 real. João gastou 240 reais. Quanto ele recebe?",
+            "correctAnswers": "4",
+            "listWrongAnswers": "5;6;3"
+        },
+        {
+            "id": "02e6e6fb-db91-47c0-aecf-74d8cee697b4",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 5,
+            "statement": "Um trem de 200 metros leva 20 segundos para atravessar um túnel de 300 metros. Qual é a velocidade média do trem em km/h?",
+            "correctAnswers": "90",
+            "listWrongAnswers": "72;100;84"
+        },
+        {
+            "id": "4b0a65f1-5319-4f06-a5b5-9a4dd0c4e5fb",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 5,
+            "statement": "Há 5 casas em linha, cada uma com uma cor, um morador, uma bebida, um cigarro e um animal diferente. Quem tem o peixe? (baseado no enigma de Einstein)",
+            "correctAnswers": "o alemão",
+            "listWrongAnswers": "o sueco;o britânico;o dinamarquês"
+        },
+        {
+            "id": "a9871ca0-10c3-43a6-b19b-ad50e7c33407",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 5,
+            "statement": "Qual o menor número de cortes retos necessários para dividir um bolo cilíndrico em 8 pedaços iguais?",
+            "correctAnswers": "3",
+            "listWrongAnswers": "4;2;5"
+        },
+        {
+            "id": "84d7d201-278c-4825-8e4d-090662b5f2e0",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 5,
+            "statement": "Três relógios tocam juntos às 12h. Um toca a cada 4h, outro a cada 6h e o terceiro a cada 8h. Em quantas horas eles tocarão juntos novamente?",
+            "correctAnswers": "24",
+            "listWrongAnswers": "12;48;36"
+        },
+        {
+            "id": "909ee331-8894-4d5b-9402-497f083c4d69",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 5,
+            "statement": "O dobro de um número somado a 3 é igual a 23. Qual é o número?",
+            "correctAnswers": "10",
+            "listWrongAnswers": "8;9;11"
+        },
+        {
+            "id": "56afa068-8713-47d7-b31f-eef17f3a9a3a",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 5,
+            "statement": "Se uma escada tem 20 degraus e subimos dois degraus por vez, quantas subidas completas faremos até o topo?",
+            "correctAnswers": "10",
+            "listWrongAnswers": "9;11;20"
+        },
+        {
+            "id": "9df112bc-42ac-4838-b033-2e77bf639fcc",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 5,
+            "statement": "Quantos números pares há entre 1 e 100 que também são múltiplos de 5?",
+            "correctAnswers": "10",
+            "listWrongAnswers": "20;15;5"
+        },
+        {
+            "id": "b6db9008-5c74-4715-abc1-dc89407cb64e",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 5,
+            "statement": "Um número dividido por 4 tem como resultado 6. Qual é o número?",
+            "correctAnswers": "24",
+            "listWrongAnswers": "20;26;28"
+        },
+        {
+            "id": "765f55a2-542d-41aa-b736-2dc530633f95",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 5,
+            "statement": "Se um produto custa 120 reais e tem 25% de desconto, qual é o preço com desconto?",
+            "correctAnswers": "90",
+            "listWrongAnswers": "80;85;95"
+        },
+        {
+            "id": "98d26dfc-b0f4-479c-a426-76deb2f66bba",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 5,
+            "statement": "Qual é o número que somado a seu triplo resulta em 48?",
+            "correctAnswers": "12",
+            "listWrongAnswers": "10;14;16"
+        },
+        {
+            "id": "dc711ef2-3f9e-4fd7-90e5-56c562536bf3",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 5,
+            "statement": "Se 4 pessoas fazem um trabalho em 6 horas, quantas horas levariam 2 pessoas para fazer o mesmo trabalho?",
+            "correctAnswers": "12",
+            "listWrongAnswers": "10;8;14"
+        },
+        {
+            "id": "b7a11eb3-abed-432e-88b5-8e9f44bb56de",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 5,
+            "statement": "Qual é a soma dos ângulos internos de um quadrado?",
+            "correctAnswers": "360",
+            "listWrongAnswers": "180;240;400"
+        },
+        {
+            "id": "ebd5e159-7619-48b4-86f0-8b065716f400",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 5,
+            "statement": "Se um carro percorre 150 km com 10 litros de combustível, quantos km ele percorre com 6 litros?",
+            "correctAnswers": "90",
+            "listWrongAnswers": "100;120;80"
+        },
+        {
+            "id": "26eededd-55f5-4a30-86e1-9ae9864b2763",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 5,
+            "statement": "Um número somado a 50 é igual ao triplo de 40. Qual é o número?",
+            "correctAnswers": "70",
+            "listWrongAnswers": "60;80;90"
+        },
+        {
+            "id": "9ee65aad-8b68-462b-a7fa-ddbabd8aca07",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 5,
+            "statement": "Se uma caixa tem 6 bolas vermelhas, 4 azuis e 2 verdes, qual a probabilidade de tirar uma azul em um sorteio?",
+            "correctAnswers": "1/3",
+            "listWrongAnswers": "1/2;2/5;1/6"
+        },
+        {
+            "id": "ca645eba-b67f-4fa9-80ba-ddbd3c638bf5",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 5,
+            "statement": "Qual é o menor número que é múltiplo de 6 e 9 ao mesmo tempo?",
+            "correctAnswers": "18",
+            "listWrongAnswers": "36;27;12"
+        },
+        {
+            "id": "7d54ad64-dbd4-4d59-9718-41aaf7aa27fb",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 5,
+            "statement": "Se a soma de dois números é 100 e um deles é o dobro do outro, qual é o menor número?",
+            "correctAnswers": "33.33",
+            "listWrongAnswers": "25;40;50"
+        },
+        {
+            "id": "32670508-2242-4b64-8fb9-bec60b150953",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 5,
+            "statement": "Quantos quadrados existem em um tabuleiro de xadrez 8x8 (de todos os tamanhos)?",
+            "correctAnswers": "204",
+            "listWrongAnswers": "64;100;256"
+        },
+        {
+            "id": "431b1d0c-e6ea-4c52-919f-eb43029979cf",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 5,
+            "statement": "Um trem viaja a 60 km/h e demora 2 horas e meia para chegar ao destino. Qual a distância percorrida?",
+            "correctAnswers": "150",
+            "listWrongAnswers": "120;140;160"
+        },
+        {
+            "id": "8f4be41f-aec3-4969-84d7-b21b9758ef69",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 5,
+            "statement": "Qual número completa a sequência: 1, 4, 9, 16, __, 36?",
+            "correctAnswers": "25",
+            "listWrongAnswers": "20;30;24"
+        },
+        {
+            "id": "73793903-0bdb-4a09-9902-f7dd4e82728e",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 5,
+            "statement": "Uma senha é formada por 3 letras distintas. Quantas senhas diferentes podem ser formadas com as letras A, B, C, D?",
+            "correctAnswers": "24",
+            "listWrongAnswers": "12;16;18"
+        },
+        {
+            "id": "b095df3c-8c0b-4b85-9d04-535242bbf5e8",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 5,
+            "statement": "Se 3 metros de tecido custam R$ 27,00, quanto custam 5 metros?",
+            "correctAnswers": "45",
+            "listWrongAnswers": "40;50;42"
+        },
+        {
+            "id": "893997e7-9688-480c-a920-83cbd1138e17",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 5,
+            "statement": "Qual número é três vezes menor que 120?",
+            "correctAnswers": "40",
+            "listWrongAnswers": "30;50;35"
+        },
+        {
+            "id": "8e951107-c004-4904-8956-23a4c0505c36",
+            "isEnabled": true,
+            "isAlternatives": true,
+            "level": 5,
+            "statement": "Qual número deve substituir o X na sequência: 2, 5, 10, 17, X, 37?",
+            "correctAnswers": "26",
+            "listWrongAnswers": "24;28;30"
+        }
+    ]
+}
